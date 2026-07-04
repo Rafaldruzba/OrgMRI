@@ -21,7 +21,7 @@ flowchart LR
     events["events<br/>raw + normalized events"]
     insights["insights<br/>decisions, bottlenecks, risks"]
     simulation["simulation<br/>scenarios + results"]
-    graph["graph<br/>graph snapshots"]
+    graph_schema["graph<br/>graph snapshots"]
     files["files<br/>object index"]
     audit["audit<br/>audit logs"]
     metrics["metrics<br/>TimescaleDB hypertables"]
@@ -34,7 +34,7 @@ flowchart LR
     events --> insights
     identity --> insights
     work --> insights
-    graph --> simulation
+    graph_schema --> simulation
     app --> files
     app --> audit
     app --> metrics
@@ -593,4 +593,3 @@ Najlepszy sposób czytania:
 2. Przejść przez diagramy 1-5 jako moduły bazy.
 3. Użyć diagramu 6 jako szybkiego widoku całego PostgreSQL.
 4. Szczegółowe opisy kolumn i retencji sprawdzić w [10-database-design.md](10-database-design.md).
-
